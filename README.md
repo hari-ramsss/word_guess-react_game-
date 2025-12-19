@@ -14,4 +14,4 @@ npm install
 npm run dev
 ```
 
-Visit `http://localhost:5173` to play the game and save the coding world!
+Visit `https://hari-ramsss.github.io/word_guess-react_game-/` to play the game and save the coding world!
